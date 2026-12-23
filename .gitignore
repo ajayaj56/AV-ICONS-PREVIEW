@@ -1,0 +1,17 @@
+# Icon files saved from the tool
+*.zip
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Private
+.env
+.env.*
+
+# Computer and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
